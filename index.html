@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Project</title>
+    <style>
+        body { 
+            background-color: #61442B; 
+        }
+        #park {
+            width: 100%;
+            height: 500px;
+            position: relative;
+            background-image: url("park.png");
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            overflow: hidden;
+        }
+        .trainCar {
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            top: 330px;
+        }
+    </style>
+    <script src="Scripts.js" defer></script>
+</head>
+<body>
+    <p>
+        <button onclick="move()">Move Train</button>
+        <button onclick="stopMoving()">Stop Train</button>
+    </p>
+    <div id="park">
+        <img id="engine"
+             class="trainCar"
+             src="Images/ENGINE.bmp"
+             alt="Train engine">
+        <img id="passenger1"
+             class="trainCar"
+             src="Images/PASSENGER1.bmp"
+             alt="Passenger car 1">
+        <img id="passenger2"
+             class="trainCar"
+             src="Images/PASSENGER2.bmp"
+             alt="Passenger car 2">
+        <img id="passenger3"
+             class="trainCar"
+             src="Images/PASSENGER3.bmp"
+             alt="Passenger car 3">
+        <img id="passenger4"
+             class="trainCar"
+             src="Images/PASSENGER4.bmp"
+             alt="Passenger car 4">
+        <img id="passenger5"
+             class="trainCar"
+             src="Images/PASSENGER5.bmp"
+             alt="Passenger car 5">
+    </div>
+</body>
+</html>
